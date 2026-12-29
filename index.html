@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Trang giới thiệu bản thân của Nguyễn Minh Hằng, học sinh lớp 12A4 trường THPT Hòn Gai.">
-<title>Nguyễn Minh Hằng | Trang cá nhân</title>
+<title>Nguyễn Minh Hằng | Góc nhỏ tuổi học trò</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#173b59;--teal:#247f89;--pink:#f8e9ef;--ink:#344454;--muted:#657582;--white:#fff}
 *{box-sizing:border-box}
@@ -46,6 +49,45 @@ h3{margin:7px 0;color:var(--navy);font-size:20px}
 footer{text-align:center;padding:24px;background:#e7f2f3;color:#415967;margin-top:30px}
 #topButton{position:fixed;right:18px;bottom:18px;border:0;border-radius:50%;width:44px;height:44px;background:var(--teal);color:white;font-size:20px;cursor:pointer;display:none}
 @media(max-width:650px){header{padding:20px 5% 42px}.hero{padding:44px 0 5px}nav{align-items:flex-start;flex-direction:column}nav ul{gap:12px}.cards,.details{grid-template-columns:1fr}main{width:92%}.section-title{font-size:26px}h1{font-size:clamp(36px,10vw,52px);letter-spacing:-.8px}}
+
+/* Giao diện mới: scrapbook học đường xanh pastel */
+body{font-family:'Be Vietnam Pro',Arial,sans-serif;background:#f5fbfc;color:#344b5b}
+header{padding:20px max(5%,calc((100% - 1120px)/2)) 54px;background:linear-gradient(125deg,#dff4f5 0%,#c9e9ef 48%,#e8f5f8 100%);color:#173b59;position:relative;overflow:hidden}
+header:before,header:after{content:"✦  ✿  ♡";position:absolute;color:#fff;font-size:38px;letter-spacing:15px;opacity:.75;pointer-events:none}
+header:before{left:3%;top:20%;transform:rotate(-12deg)}
+header:after{right:3%;bottom:8%;transform:rotate(12deg)}
+nav{position:relative;z-index:2}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:25px;color:#247f89}
+nav a{color:#24576c;padding:7px 11px;border-radius:22px}
+nav a:hover{background:#fff;color:#247f89;text-decoration:none}
+.hero{max-width:1120px;margin:auto;padding:54px 0 12px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:38px;position:relative;z-index:1}
+.eyebrow{color:#397f8d;letter-spacing:3px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(48px,6vw,78px);font-weight:600;line-height:1.08;letter-spacing:-.5px;color:#173b59;margin:14px 0 18px}
+.hero p{color:#365d70;font-size:18px;max-width:510px}
+.hero-photo{height:390px;width:100%;border:8px solid #fff;border-radius:46% 46% 22px 22px;overflow:hidden;box-shadow:0 16px 38px #285d7028;transform:rotate(1deg);background:#d7edf0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-tag{display:inline-block;margin-top:15px;padding:8px 16px;border:1px dashed #6aaab2;border-radius:30px;background:#fff;color:#286c7b;font-weight:600}
+main{width:min(1080px,92%);margin:36px auto 58px}
+section{padding:clamp(22px,4vw,40px);margin:26px 0;border-radius:22px;background:#fff;box-shadow:0 10px 32px #285d700d;border:1px solid #e0eff1}
+.section-title{font-family:'Playfair Display',Georgia,serif;color:#247f89;font-size:clamp(29px,4vw,38px);font-weight:600}
+.section-note{color:#6a818d}
+.panel{border-color:#e0eff1;box-shadow:0 8px 24px #285d700d}
+.name,h3{font-family:'Playfair Display',Georgia,serif}
+.name{color:#247f89}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.club-card{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;border:1px solid #dfedf0;border-radius:19px;box-shadow:0 8px 22px #285d700c}
+.club-card .club-photo{width:100%;height:210px;object-fit:cover;display:block;background:#e7f3f5}
+.club-card .club-copy{padding:18px 20px 21px}
+.club-card h3{color:#1e6476;font-size:23px;margin:0 0 8px}
+.club-card p{color:#536d7b;margin:0}
+.club-label{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:20px;background:#eaf6f7;color:#397f8d;font-size:12px;font-weight:700;letter-spacing:.5px}
+.info-card{background:#f1f9fa}
+.dream{background:linear-gradient(135deg,#f7fcfc,#e9f6f7);border-color:#dcebed}
+footer{background:#dceff1;color:#365d70}
+#topButton{background:#247f89}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:42px 0 10px;gap:24px}.hero p{margin-left:auto;margin-right:auto}.hero-photo{height:310px;width:min(100%,420px);justify-self:center}.cards{grid-template-columns:1fr}header{padding-left:5%;padding-right:5%}}
+@media(max-width:520px){h1{font-size:46px}.hero-photo{height:270px}.club-card .club-photo{height:220px}}
+
 </style>
 </head>
 <body>
@@ -53,9 +95,15 @@ footer{text-align:center;padding:24px;background:#e7f2f3;color:#415967;margin-to
 <nav><div class="logo">✦ HANG'S PAGE</div><ul>
 <li><a href="#gioi-thieu">Giới thiệu</a></li><li><a href="#so-thich">Sở thích</a></li><li><a href="#clb">CLB trường</a></li><li><a href="#dinh-huong">Định hướng</a></li>
 </ul></nav>
-<div class="hero"><div class="eyebrow">WELCOME TO MY PAGE</div>
+<div class="hero">
+<div class="hero-copy">
+<div class="eyebrow">CHÀO MỪNG ĐẾN VỚI GÓC NHỎ CỦA MÌNH</div>
 <h1>Nguyễn Minh Hằng</h1>
-<p>Một chút về bản thân, sở thích và những điều mình yêu quý.</p></div>
+<p>Nơi lưu giữ những sở thích, hoạt động tuổi học trò và những kỷ niệm đẹp dưới mái trường THPT Hòn Gai.</p>
+<span class="hero-tag">✿ Minh Hằng · 12A4 · THPT Hòn Gai</span>
+</div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1100&q=85" alt="Các bạn học sinh cùng học tập và sinh hoạt"></div>
+</div>
 </header>
 <main>
 <section id="gioi-thieu"><h2 class="section-title">Xin chào, mình là Minh Hằng!</h2><p class="section-note">Rất vui vì bạn đã ghé thăm trang web của mình.</p>
@@ -68,13 +116,13 @@ footer{text-align:center;padding:24px;background:#e7f2f3;color:#415967;margin-to
 <article class="hobby-card"><div class="hobby-icon">🎬</div><h3>Xem phim</h3><p>Xem phim giúp mình thư giãn, giải trí và đôi khi học được những điều ý nghĩa từ các câu chuyện.</p></article>
 <article class="hobby-card"><div class="hobby-icon">☕</div><h3>Đi cà phê</h3><p>Mình thích tìm những quán cà phê dễ thương để trò chuyện, gặp gỡ bạn bè và tận hưởng khoảng thời gian thoải mái.</p></article>
 </div></section>
-<section id="clb"><h2 class="section-title">5 câu lạc bộ ở trường</h2><p class="section-note">Mỗi câu lạc bộ là một không gian để học sinh khám phá sở thích và phát triển khả năng của mình.</p>
+<section id="clb"><h2 class="section-title">5 câu lạc bộ ở trường</h2><p class="section-note">Mỗi câu lạc bộ là một không gian để học sinh khám phá sở thích, thử sức với điều mới và phát triển khả năng của mình.</p>
 <div class="cards">
-<article class="club-card"><div class="club-icon">🎤</div><div><h3>CLB MC</h3><p>CLB MC là nơi dành cho những bạn yêu thích dẫn chương trình, giao tiếp và đứng trước đám đông. Thành viên có cơ hội luyện giọng nói, cách phát âm, ngôn ngữ cơ thể, khả năng ứng biến và cách kết nối với khán giả qua các hoạt động của trường.</p></div></article>
-<article class="club-card"><div class="club-icon">📚</div><div><h3>Hòn Gai Books and Films Club</h3><p>Đây là câu lạc bộ dành cho những bạn yêu sách và phim ảnh. Các thành viên có thể cùng đọc, chia sẻ cảm nhận về những cuốn sách, bộ phim yêu thích, trao đổi góc nhìn và tham gia các hoạt động sáng tạo xoay quanh văn học, điện ảnh.</p></div></article>
-<article class="club-card"><div class="club-icon">📷</div><div><h3>Hòn Gai 360</h3><p>CLB Hòn Gai 360 hướng đến việc ghi lại những khoảnh khắc và câu chuyện của trường học. Thành viên có thể tìm hiểu cách chụp ảnh, xây dựng nội dung, quan sát sự kiện và lưu giữ những hình ảnh đẹp về thầy cô, bạn bè và mái trường.</p></div></article>
-<article class="club-card"><div class="club-icon">📻</div><div><h3>Hòn Gai Radio</h3><p>Hòn Gai Radio là nơi chia sẻ thông tin, câu chuyện và cảm xúc qua những nội dung phát thanh. Khi tham gia, học sinh có thể rèn luyện kỹ năng viết lời dẫn, đọc phát thanh, làm việc nhóm và truyền tải thông điệp tích cực đến mọi người.</p></div></article>
-<article class="club-card"><div class="club-icon">✨</div><div><h3>Gen10</h3><p>Gen10 là không gian để học sinh kết nối, thể hiện cá tính và tham gia các hoạt động sáng tạo. Đây cũng là dịp để các thành viên thử sức với những ý tưởng mới, học cách phối hợp và cùng nhau tạo nên những kỷ niệm đáng nhớ trong thời học sinh.</p></div></article>
+<article class="club-card"><img class="club-photo" src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=85" alt="Micro và không gian luyện tập dẫn chương trình"><div class="club-copy"><span class="club-label">GIAO TIẾP · SÂN KHẤU</span><h3>CLB MC</h3><p>CLB MC là nơi dành cho những bạn yêu thích dẫn chương trình, giao tiếp và đứng trước đám đông. Thành viên có cơ hội luyện giọng nói, cách phát âm, ngôn ngữ cơ thể và khả năng ứng biến. Qua các buổi tập dẫn và hoạt động của trường, mỗi người có thể tự tin hơn khi thể hiện bản thân.</p></div></article>
+<article class="club-card"><img class="club-photo" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85" alt="Không gian thư viện với nhiều sách"><div class="club-copy"><span class="club-label">SÁCH · ĐIỆN ẢNH</span><h3>Hòn Gai Books and Films Club</h3><p>Đây là câu lạc bộ dành cho những bạn yêu sách và phim ảnh. Các thành viên cùng đọc, chia sẻ cảm nhận về những cuốn sách và bộ phim yêu thích, trao đổi góc nhìn và tham gia các hoạt động sáng tạo. Câu lạc bộ giúp học sinh nuôi dưỡng thói quen đọc, khả năng cảm thụ và cách trình bày suy nghĩ của mình.</p></div></article>
+<article class="club-card"><img class="club-photo" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85" alt="Máy ảnh dùng để ghi lại khoảnh khắc"><div class="club-copy"><span class="club-label">NHIẾP ẢNH · TRUYỀN THÔNG</span><h3>Hòn Gai 360</h3><p>CLB Hòn Gai 360 hướng đến việc ghi lại những khoảnh khắc và câu chuyện của trường học. Thành viên có thể tìm hiểu cách chụp ảnh, xây dựng nội dung, quan sát sự kiện và lưu giữ hình ảnh đẹp về thầy cô, bạn bè, mái trường. Đây cũng là dịp để rèn mắt quan sát và sự sáng tạo.</p></div></article>
+<article class="club-card"><img class="club-photo" src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1000&q=85" alt="Micro trong phòng thu podcast"><div class="club-copy"><span class="club-label">PHÁT THANH · KỂ CHUYỆN</span><h3>Hòn Gai Radio</h3><p>Hòn Gai Radio là nơi chia sẻ thông tin, câu chuyện và cảm xúc qua những nội dung phát thanh. Thành viên có thể cùng lên ý tưởng, viết lời dẫn, thu âm và biên tập các chương trình. Khi tham gia, học sinh được rèn luyện giọng đọc, kỹ năng viết, giao tiếp và làm việc nhóm.</p></div></article>
+<article class="club-card"><img class="club-photo" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85" alt="Nhóm bạn trẻ cùng tham gia hoạt động"><div class="club-copy"><span class="club-label">SÁNG TẠO · KẾT NỐI</span><h3>Gen10</h3><p>Gen10 là không gian để học sinh kết nối, thể hiện cá tính và tham gia các hoạt động sáng tạo. Các thành viên có thể đề xuất ý tưởng, phối hợp tổ chức hoạt động và cùng tạo nên những dự án chung. Câu lạc bộ khuyến khích tinh thần chủ động, sự tự tin và khả năng hợp tác.</p></div></article>
 </div>
 </section>
 <section id="dinh-huong"><h2 class="section-title">Định hướng tương lai</h2><p class="section-note">Mục tiêu học tập và ngôi trường mình muốn tìm hiểu.</p>
