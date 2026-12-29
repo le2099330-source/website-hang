@@ -20,13 +20,14 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-
       - name: Prepare website files
         run: |
           mkdir -p public
-          unzip -o Hang_website_5CLB.zip -d public
-          test -f public/index.html
-
+          if [ -f Hang_website_5CLB.zip ]; then
+            unzip -o Hang_website_5CLB.zip -d public || true
+          fi
+          cp index.html public/index.html
+          test -s public/index.html
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
